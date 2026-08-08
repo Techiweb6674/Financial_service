@@ -1,0 +1,429 @@
+/* =========================================================
+   SERVICES DROPDOWN
+========================================================= */
+
+.services-menu {
+  position: static;
+}
+
+
+/* =========================================================
+   DROPDOWN CONTAINER
+========================================================= */
+
+.services-dropdown {
+  position: absolute;
+
+  top: 100%;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: min(1240px, calc(100vw - 40px));
+
+  box-sizing: border-box;
+
+  padding: 30px;
+
+  background: #ffffff;
+
+  border: 1px solid #dce6f1;
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 30px 70px rgba(20, 55, 90, 0.16),
+    0 12px 30px rgba(20, 55, 90, 0.08);
+
+  z-index: 99999;
+}
+
+
+/* =========================================================
+   HOVER BRIDGE
+========================================================= */
+
+.services-dropdown::after {
+  content: "";
+
+  position: absolute;
+
+  top: -30px;
+
+  left: 0;
+
+  width: 100%;
+
+  height: 30px;
+
+  background: transparent;
+}
+
+
+/* =========================================================
+   DROPDOWN ARROW
+========================================================= */
+
+.services-dropdown::before {
+  content: "";
+
+  position: absolute;
+
+  top: -9px;
+
+  left: 50%;
+
+  width: 18px;
+
+  height: 18px;
+
+  background: #ffffff;
+
+  border-left: 1px solid #dce6f1;
+
+  border-top: 1px solid #dce6f1;
+
+  transform:
+    translateX(-50%)
+    rotate(45deg);
+
+  z-index: 2;
+}
+
+
+/* =========================================================
+   5 × 2 GRID
+========================================================= */
+
+.services-dropdown-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(5, minmax(0, 1fr));
+
+  grid-template-rows:
+    repeat(2, auto);
+
+  gap: 16px;
+
+  width: 100%;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SERVICE CARD
+========================================================= */
+
+.service-dropdown-card {
+  width: 100%;
+
+  min-width: 0;
+
+  min-height: 145px;
+
+  box-sizing: border-box;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  justify-content: center;
+
+  gap: 13px;
+
+  padding: 20px;
+
+  background: #ffffff;
+
+  border: 1px solid #d9e5f1;
+
+  border-radius: 17px;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+
+/* =========================================================
+   CARD HOVER
+========================================================= */
+
+.service-dropdown-card:hover {
+  transform: translateY(-3px);
+
+  background: #f8fbff;
+
+  border-color: #b9cee4;
+
+  box-shadow:
+    0 10px 25px rgba(20, 65, 105, 0.10);
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.service-dropdown-icon {
+  width: 46px;
+
+  height: 46px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #edf5ff;
+
+  color: #14558f;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+
+.service-dropdown-card:hover
+.service-dropdown-icon {
+  background: #14558f;
+
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.service-dropdown-content {
+  width: 100%;
+
+  min-width: 0;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.service-dropdown-content h4 {
+  margin: 0 0 7px;
+
+  color: #2a3d56;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  line-height: 1.3;
+
+  white-space: normal;
+
+  overflow-wrap: break-word;
+}
+
+
+/* =========================================================
+   RATE
+========================================================= */
+
+.service-dropdown-content p {
+  margin: 0;
+
+  color: #15558f;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+========================================================= */
+
+@media (min-width: 1200px) {
+
+  .services-dropdown {
+    width: min(
+      1240px,
+      calc(100vw - 40px)
+    );
+
+    padding: 30px;
+  }
+
+  .services-dropdown-grid {
+    grid-template-columns:
+      repeat(5, minmax(0, 1fr));
+
+    gap: 16px;
+  }
+
+  .service-dropdown-card {
+    min-height: 145px;
+  }
+}
+
+
+/* =========================================================
+   MEDIUM DESKTOP
+========================================================= */
+
+@media (max-width: 1199px) {
+
+  .services-dropdown {
+    width: calc(100vw - 40px);
+
+    padding: 24px;
+  }
+
+  .services-dropdown-grid {
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr));
+  }
+
+  .service-dropdown-card {
+    min-height: 130px;
+
+    padding: 17px;
+  }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 950px) {
+
+  .services-dropdown {
+    width: calc(100vw - 30px);
+
+    padding: 20px;
+  }
+
+  .services-dropdown-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+    gap: 12px;
+  }
+
+  .service-dropdown-card {
+    min-height: 120px;
+
+    padding: 15px;
+  }
+
+  .service-dropdown-icon {
+    width: 42px;
+
+    height: 42px;
+  }
+
+  .service-dropdown-content h4 {
+    font-size: 14px;
+  }
+}
+
+
+/* =========================================================
+   SMALL TABLET
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .services-dropdown {
+    position: fixed;
+
+    top: 70px;
+
+    left: 15px;
+
+    right: 15px;
+
+    width: auto;
+
+    max-height:
+      calc(100vh - 85px);
+
+    overflow-y: auto;
+
+    transform: none;
+
+    padding: 16px;
+
+    border-radius: 20px;
+  }
+
+  .services-dropdown::before,
+  .services-dropdown::after {
+    display: none;
+  }
+
+  .services-dropdown-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 500px) {
+
+  .services-dropdown {
+    top: 65px;
+
+    left: 10px;
+
+    right: 10px;
+
+    padding: 12px;
+  }
+
+  .services-dropdown-grid {
+    grid-template-columns: 1fr;
+
+    gap: 10px;
+  }
+
+  .service-dropdown-card {
+    min-height: 75px;
+
+    flex-direction: row;
+
+    align-items: center;
+
+    padding: 12px;
+
+    gap: 12px;
+  }
+
+  .service-dropdown-icon {
+    width: 42px;
+
+    height: 42px;
+  }
+}

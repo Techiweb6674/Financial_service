@@ -1,0 +1,70 @@
+.loan-documents{
+    padding:100px 0;
+    background:#F8FBFF;
+}
+
+.documents-grid{
+    margin-top:60px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.document-card{
+    background:#fff;
+    padding:35px;
+    border-radius:22px;
+    border:1px solid #E5E7EB;
+    text-align:center;
+    transition:.35s;
+    box-shadow:0 12px 30px rgba(15,23,42,.06);
+}
+
+.document-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 45px rgba(15,23,42,.12);
+}
+
+.document-icon{
+    width:80px;
+    height:80px;
+    margin:auto;
+    margin-bottom:25px;
+    background:#153B69;
+    color:#fff;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.document-card h3{
+    margin-bottom:15px;
+    color:#0F172A;
+    font-size:22px;
+}
+
+.document-card p{
+    color:#64748B;
+    line-height:1.8;
+}
+
+@media(max-width:992px){
+
+.documents-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.documents-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}

@@ -1,0 +1,453 @@
+/* ==========================================
+   EMI CALCULATOR - PART 1
+========================================== */
+
+.emi-section{
+    padding:100px 0;
+    background:#F8FAFC;
+}
+
+.emi-wrapper{
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:35px;
+    align-items:start;
+}
+
+.emi-left,
+.emi-right{
+    background:#ffffff;
+    border:1px solid #E5E7EB;
+    border-radius:24px;
+    padding:35px;
+    box-shadow:0 18px 45px rgba(15,23,42,.06);
+}
+
+/* ===========================
+   LEFT SIDE
+=========================== */
+
+.slider-card{
+    margin-bottom:30px;
+}
+
+.slider-card:last-child{
+    margin-bottom:0;
+}
+
+.slider-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+.slider-header label{
+    color:#374151;
+    font-size:15px;
+    font-weight:600;
+}
+
+.slider-value{
+    background:#EEF4FB;
+    color:#153B69;
+    padding:8px 16px;
+    border-radius:12px;
+    font-weight:700;
+    font-size:14px;
+}
+
+.range-slider{
+    width:100%;
+    appearance:none;
+    height:8px;
+    border-radius:50px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.range-slider::-webkit-slider-thumb{
+    appearance:none;
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    background:#ffffff;
+    border:5px solid #153B69;
+    box-shadow:0 6px 15px rgba(21,59,105,.25);
+    transition:.25s;
+}
+
+.range-slider::-webkit-slider-thumb:hover{
+    transform:scale(1.1);
+}
+
+.range-slider::-moz-range-thumb{
+    width:22px;
+    height:22px;
+    border:none;
+    border-radius:50%;
+    background:#153B69;
+}
+
+.trust-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin-top:40px;
+}
+
+.trust-card{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:16px;
+    background:#F8FAFC;
+    border:1px solid #E5E7EB;
+    border-radius:14px;
+    transition:.3s;
+}
+
+.trust-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(15,23,42,.08);
+}
+
+.trust-card svg{
+    color:#22C55E;
+}
+
+.trust-card span{
+    color:#374151;
+    font-size:15px;
+    font-weight:600;
+}
+
+/* ===========================
+   RIGHT SIDE
+=========================== */
+
+.emi-result{
+    background:linear-gradient(135deg,#153B69,#2F4F6F);
+    color:#ffffff;
+    text-align:center;
+    padding:32px;
+    border-radius:20px;
+    margin-bottom:30px;
+}
+
+.emi-result span{
+    display:block;
+    opacity:.9;
+    margin-bottom:10px;
+}
+
+.emi-result h1{
+    font-size:42px;
+    font-weight:700;
+}
+
+.chart-area{
+    width:100%;
+    height:280px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.recharts-wrapper{
+    margin:auto;
+}
+
+.recharts-surface{
+    overflow:visible;
+}
+
+.recharts-sector{
+    transition:.35s ease;
+}
+
+.recharts-sector:hover{
+    opacity:.85;
+}
+
+/* ==========================================
+   EMI CALCULATOR - PART 2
+========================================== */
+
+/* ===========================
+   SUMMARY CARD
+=========================== */
+
+.summary-card{
+    background:#FFFFFF;
+    border:1px solid #E5E7EB;
+    border-radius:18px;
+    padding:24px;
+    margin-bottom:30px;
+}
+
+.summary-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+    border-bottom:1px solid #ECECEC;
+}
+
+.summary-item:last-child{
+    border-bottom:none;
+}
+
+.summary-left{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.legend-dot{
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    flex-shrink:0;
+}
+
+.legend-dot.principal{
+    background:#153B69;
+}
+
+.legend-dot.interest{
+    background:#8FAE9D;
+}
+
+.summary-item span{
+    color:#6B7280;
+    font-size:15px;
+    font-weight:500;
+}
+
+.summary-item strong{
+    color:#153B69;
+    font-size:18px;
+    font-weight:700;
+}
+
+.summary-item.total{
+    background:#F8FAFC;
+    border:none;
+    border-radius:14px;
+    margin-top:18px;
+    padding:18px 20px;
+}
+
+.summary-item.total span{
+    color:#374151;
+    font-weight:600;
+}
+
+.summary-item.total strong{
+    font-size:22px;
+}
+
+/* ===========================
+   APPLY BUTTON
+=========================== */
+
+.apply-loan-btn{
+    width:100%;
+    height:58px;
+    border:none;
+    border-radius:14px;
+    background:#153B69;
+    color:#FFFFFF;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.apply-loan-btn:hover{
+    background:#214E84;
+    transform:translateY(-3px);
+    box-shadow:0 16px 35px rgba(21,59,105,.22);
+}
+
+.apply-loan-btn svg{
+    transition:.3s;
+}
+
+.apply-loan-btn:hover svg{
+    transform:translateX(5px);
+}
+
+/* ===========================
+   FOCUS STATES
+=========================== */
+
+.range-slider:focus{
+    outline:none;
+}
+
+.apply-loan-btn:focus{
+    outline:none;
+    box-shadow:0 0 0 4px rgba(21,59,105,.15);
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media(max-width:1100px){
+
+    .emi-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .emi-left,
+    .emi-right{
+        padding:30px;
+    }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+    .emi-section{
+        padding:70px 0;
+    }
+
+    .emi-left,
+    .emi-right{
+        padding:24px;
+    }
+
+    .emi-result{
+        padding:24px;
+    }
+
+    .emi-result h1{
+        font-size:34px;
+    }
+
+    .chart-area{
+        height:230px;
+    }
+
+    .summary-card{
+        padding:20px;
+    }
+
+    .summary-item{
+        padding:15px 0;
+    }
+
+    .summary-item strong{
+        font-size:16px;
+    }
+
+    .summary-item.total strong{
+        font-size:18px;
+    }
+
+    .trust-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+    .emi-left,
+    .emi-right{
+        padding:20px;
+        border-radius:18px;
+    }
+
+    .slider-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .slider-value{
+        width:100%;
+        text-align:center;
+    }
+
+    .emi-result{
+        padding:20px;
+    }
+
+    .emi-result h1{
+        font-size:28px;
+    }
+
+    .chart-area{
+        height:210px;
+    }
+
+    .summary-item{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .summary-left{
+        width:100%;
+    }
+
+    .summary-item strong{
+        font-size:15px;
+    }
+
+    .summary-item.total{
+        padding:16px;
+    }
+
+    .summary-item.total strong{
+        font-size:18px;
+    }
+
+    .apply-loan-btn{
+        height:52px;
+        font-size:15px;
+    }
+
+}
+
+/* ===========================
+   SMOOTH ANIMATIONS
+=========================== */
+
+.slider-card,
+.trust-card,
+.summary-card,
+.emi-result{
+    animation:fadeUp .6s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}

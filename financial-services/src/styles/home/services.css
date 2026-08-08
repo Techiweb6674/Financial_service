@@ -1,0 +1,69 @@
+.loan-card{
+    background:#fff;
+    border-radius:22px;
+    overflow:hidden;
+    border:1px solid var(--border);
+    transition:.35s;
+    box-shadow:0 10px 35px rgba(0,0,0,.05);
+}
+
+.loan-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 55px rgba(0,0,0,.12);
+}
+
+.loan-image{
+    background:#f8fafc;
+    padding:20px;
+}
+
+.loan-image img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    display:block;
+}
+
+.loan-content{
+    padding:28px;
+}
+
+.loan-content h3{
+    margin-bottom:15px;
+    font-size:24px;
+    color:#24344d;
+}
+
+.loan-content p{
+    color:#667085;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.loan-features{
+    list-style:none;
+    padding:0;
+    margin:0 0 25px;
+}
+
+.loan-features li{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:12px;
+    color:#475467;
+    font-size:15px;
+}
+
+.loan-features svg{
+    color:#1fa971;
+}
+
+.loan-buttons{
+    display:flex;
+    gap:12px;
+}
+
+.loan-buttons .btn{
+    flex:1;
+}

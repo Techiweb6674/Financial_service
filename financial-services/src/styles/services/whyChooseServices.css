@@ -1,0 +1,88 @@
+.why-services{
+
+    padding:100px 0;
+    background:#F8FAFC;
+
+}
+
+.why-services-grid{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:28px;
+    margin-top:60px;
+
+}
+
+.why-service-card{
+
+    background:#fff;
+    border-radius:22px;
+    border:1px solid #E5E7EB;
+    padding:35px 28px;
+    transition:.35s;
+    text-align:left;
+
+}
+
+.why-service-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:0 22px 45px rgba(15,23,42,.08);
+
+}
+
+.why-icon{
+
+    width:72px;
+    height:72px;
+    border-radius:18px;
+    background:#EEF4FB;
+    color:#153B69;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:24px;
+
+}
+
+.why-service-card h3{
+
+    font-size:22px;
+    color:#1F2937;
+    margin-bottom:14px;
+
+}
+
+.why-service-card p{
+
+    color:#6B7280;
+    line-height:1.8;
+
+}
+
+@media(max-width:1100px){
+
+    .why-services-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .why-services{
+
+        padding:70px 0;
+
+    }
+
+    .why-services-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

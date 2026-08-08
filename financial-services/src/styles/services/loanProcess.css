@@ -1,0 +1,164 @@
+.loan-process{
+    padding:100px 0;
+    background:#ffffff;
+}
+
+.process-grid{
+    margin-top:60px;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:25px;
+    position:relative;
+}
+
+.process-grid::before{
+    content:"";
+    position:absolute;
+    top:78px;
+    left:10%;
+    right:10%;
+    height:2px;
+    background:#D6E3F1;
+    z-index:0;
+}
+
+.process-card{
+    position:relative;
+    background:#fff;
+    border:1px solid #E5E7EB;
+    border-radius:22px;
+    padding:35px 25px;
+    text-align:center;
+    transition:.35s;
+    z-index:1;
+}
+
+.process-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(15,23,42,.08);
+    border-color:#153B69;
+}
+
+.process-number{
+    position:absolute;
+    top:-18px;
+    left:50%;
+    transform:translateX(-50%);
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:#153B69;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:700;
+    font-size:15px;
+    border:4px solid #fff;
+    box-shadow:0 8px 20px rgba(21,59,105,.2);
+}
+
+.process-icon{
+    width:82px;
+    height:82px;
+    margin:20px auto 25px;
+    background:#EEF4FB;
+    color:#153B69;
+    border-radius:22px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:.35s;
+}
+
+.process-card:hover .process-icon{
+    background:#153B69;
+    color:#fff;
+}
+
+.process-card h3{
+    font-size:21px;
+    color:#1F2937;
+    margin-bottom:14px;
+    font-weight:700;
+}
+
+.process-card p{
+    color:#6B7280;
+    line-height:1.8;
+    font-size:15px;
+}
+
+/* connector arrow */
+
+.process-card:not(:last-child)::after{
+    content:"➜";
+    position:absolute;
+    right:-22px;
+    top:70px;
+    font-size:24px;
+    color:#153B69;
+    font-weight:700;
+}
+
+@media(max-width:1200px){
+
+    .process-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .process-grid::before{
+        display:none;
+    }
+
+    .process-card::after{
+        display:none;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .loan-process{
+        padding:70px 0;
+    }
+
+    .process-grid{
+        grid-template-columns:1fr;
+        gap:24px;
+    }
+
+    .process-card{
+        padding:30px 22px;
+    }
+
+    .process-icon{
+        width:70px;
+        height:70px;
+    }
+
+    .process-card h3{
+        font-size:19px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .process-card{
+        border-radius:18px;
+        padding:25px 20px;
+    }
+
+    .process-number{
+        width:34px;
+        height:34px;
+        font-size:14px;
+    }
+
+    .process-icon{
+        width:64px;
+        height:64px;
+    }
+
+}

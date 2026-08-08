@@ -1,0 +1,392 @@
+.loan-details-section {
+  width: 100%;
+
+  padding: 90px 0;
+
+  background: #f7faff;
+}
+
+.loan-details-container {
+  width: min(1180px, calc(100% - 40px));
+
+  margin: 0 auto;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.loan-details-header {
+  display: grid;
+
+  grid-template-columns: 1fr 0.8fr;
+
+  align-items: end;
+
+  gap: 70px;
+
+  margin-bottom: 45px;
+}
+
+.loan-details-heading {
+  max-width: 600px;
+}
+
+.loan-details-eyebrow {
+  display: block;
+
+  margin-bottom: 12px;
+
+  color: #1c619f;
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.2px;
+}
+
+.loan-details-heading h2 {
+  margin: 0;
+
+  color: #173653;
+
+  font-size: clamp(30px, 4vw, 42px);
+
+  line-height: 1.2;
+
+  font-weight: 800;
+
+  letter-spacing: -0.7px;
+}
+
+.loan-details-header > p {
+  margin: 0;
+
+  color: #718096;
+
+  font-size: 14px;
+
+  line-height: 1.75;
+}
+
+/* =========================================
+   GRID
+========================================= */
+
+.loan-details-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 18px;
+}
+
+/* =========================================
+   CARD
+========================================= */
+
+.loan-detail-card {
+  min-height: 155px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  padding: 22px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #e1e9f1;
+
+  border-radius: 13px;
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.loan-detail-card:hover {
+  transform: translateY(-4px);
+
+  border-color: #cad9e7;
+
+  box-shadow:
+    0 15px 35px rgba(25, 63, 97, 0.08);
+}
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.loan-detail-card-top {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.loan-detail-icon {
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: #eaf3fb;
+
+  color: #1c619f;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.loan-detail-card:hover .loan-detail-icon {
+  background: #1c619f;
+
+  color: #ffffff;
+}
+
+.loan-detail-number {
+  color: #a3afbb;
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.8px;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.loan-detail-content {
+  margin-top: 22px;
+}
+
+.loan-detail-label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #7d8d9d;
+
+  font-size: 11px;
+
+  font-weight: 600;
+}
+
+.loan-detail-content strong {
+  display: block;
+
+  color: #23425f;
+
+  font-size: 17px;
+
+  line-height: 1.35;
+
+  font-weight: 800;
+}
+
+/* =========================================
+   BOTTOM
+========================================= */
+
+.loan-details-bottom {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 30px;
+
+  margin-top: 25px;
+
+  padding: 18px 20px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #e1e9f1;
+
+  border-radius: 10px;
+}
+
+/* =========================================
+   NOTE
+========================================= */
+
+.loan-details-note {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 9px;
+
+  max-width: 700px;
+}
+
+.loan-details-dot {
+  width: 7px;
+  height: 7px;
+
+  flex-shrink: 0;
+
+  margin-top: 6px;
+
+  border-radius: 50%;
+
+  background: #1c619f;
+}
+
+.loan-details-note p {
+  margin: 0;
+
+  color: #7a8998;
+
+  font-size: 11px;
+
+  line-height: 1.65;
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.loan-details-cta {
+  flex-shrink: 0;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 12px 18px;
+
+  border-radius: 8px;
+
+  background: #174f88;
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.loan-details-cta:hover {
+  background: #123f6d;
+
+  transform: translateY(-2px);
+}
+
+.loan-details-cta svg {
+  transition: transform 0.2s ease;
+}
+
+.loan-details-cta:hover svg {
+  transform: translateX(3px);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 950px) {
+
+  .loan-details-section {
+    padding: 70px 0;
+  }
+
+  .loan-details-header {
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+
+    align-items: start;
+  }
+
+  .loan-details-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .loan-details-section {
+    padding: 55px 0;
+  }
+
+  .loan-details-container {
+    width: min(100% - 28px, 1180px);
+  }
+
+  .loan-details-header {
+    margin-bottom: 32px;
+  }
+
+  .loan-details-heading h2 {
+    font-size: 29px;
+  }
+
+  .loan-details-header > p {
+    font-size: 13px;
+  }
+
+  .loan-details-grid {
+    grid-template-columns: 1fr;
+
+    gap: 13px;
+  }
+
+  .loan-detail-card {
+    min-height: 140px;
+
+    padding: 20px;
+  }
+
+  .loan-details-bottom {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 18px;
+
+    padding: 15px;
+  }
+
+  .loan-details-cta {
+    width: 100%;
+
+    box-sizing: border-box;
+  }
+
+}

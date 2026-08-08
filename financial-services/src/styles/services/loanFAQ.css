@@ -1,0 +1,338 @@
+.loan-faq-section {
+  width: 100%;
+
+  padding: 90px 0;
+
+  background: #ffffff;
+}
+
+.loan-faq-container {
+  width: min(900px, calc(100% - 40px));
+
+  margin: 0 auto;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.loan-faq-header {
+  max-width: 700px;
+
+  margin: 0 auto 45px;
+
+  text-align: center;
+}
+
+.loan-faq-eyebrow {
+  display: inline-block;
+
+  margin-bottom: 12px;
+
+  color: #1c619f;
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.2px;
+}
+
+.loan-faq-header h2 {
+  margin: 0;
+
+  color: #173653;
+
+  font-size: clamp(30px, 4vw, 42px);
+
+  line-height: 1.2;
+
+  font-weight: 800;
+
+  letter-spacing: -0.7px;
+}
+
+.loan-faq-header p {
+  max-width: 600px;
+
+  margin: 15px auto 0;
+
+  color: #718096;
+
+  font-size: 14px;
+
+  line-height: 1.75;
+}
+
+/* =========================================
+   FAQ LIST
+========================================= */
+
+.loan-faq-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+/* =========================================
+   FAQ ITEM
+========================================= */
+
+.loan-faq-item {
+  overflow: hidden;
+
+  background: #f8fbfe;
+
+  border: 1px solid #e1e9f1;
+
+  border-radius: 10px;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.loan-faq-item.is-open {
+  background: #ffffff;
+
+  border-color: #cbd9e7;
+}
+
+/* =========================================
+   QUESTION
+========================================= */
+
+.loan-faq-question {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: 40px 1fr 35px;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 18px 20px;
+
+  box-sizing: border-box;
+
+  border: 0;
+
+  background: transparent;
+
+  color: #294660;
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+.loan-faq-question-number {
+  color: #1c619f;
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.7px;
+}
+
+.loan-faq-question-text {
+  color: #294660;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  line-height: 1.45;
+}
+
+.loan-faq-chevron {
+  width: 30px;
+  height: 30px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  justify-self: end;
+
+  border-radius: 50%;
+
+  background: #edf4fa;
+
+  color: #1c619f;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.loan-faq-item.is-open .loan-faq-chevron {
+  transform: rotate(180deg);
+
+  background: #1c619f;
+
+  color: #ffffff;
+}
+
+/* =========================================
+   ANSWER
+========================================= */
+
+.loan-faq-answer-wrapper {
+  overflow: hidden;
+
+  transition:
+    max-height 0.3s ease;
+}
+
+.loan-faq-answer {
+  padding: 0 20px 20px 72px;
+}
+
+.loan-faq-answer p {
+  margin: 0;
+
+  color: #748698;
+
+  font-size: 12px;
+
+  line-height: 1.75;
+}
+
+/* =========================================
+   BOTTOM NOTE
+========================================= */
+
+.loan-faq-note {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 6px;
+
+  margin-top: 28px;
+
+  padding: 15px 18px;
+
+  box-sizing: border-box;
+
+  background: #f5f9fc;
+
+  border: 1px solid #e2eaf1;
+
+  border-radius: 9px;
+
+  text-align: center;
+}
+
+.loan-faq-note strong {
+  color: #294660;
+
+  font-size: 11px;
+}
+
+.loan-faq-note span {
+  color: #7b8a99;
+
+  font-size: 11px;
+
+  line-height: 1.5;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 700px) {
+
+  .loan-faq-section {
+    padding: 70px 0;
+  }
+
+  .loan-faq-container {
+    width: min(100% - 28px, 900px);
+  }
+
+  .loan-faq-question {
+    grid-template-columns: 32px 1fr 32px;
+
+    padding: 16px;
+  }
+
+  .loan-faq-answer {
+    padding: 0 16px 18px 60px;
+  }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 500px) {
+
+  .loan-faq-section {
+    padding: 55px 0;
+  }
+
+  .loan-faq-header {
+    margin-bottom: 32px;
+  }
+
+  .loan-faq-header h2 {
+    font-size: 29px;
+  }
+
+  .loan-faq-header p {
+    font-size: 13px;
+  }
+
+  .loan-faq-question {
+    grid-template-columns: 28px 1fr 30px;
+
+    gap: 8px;
+
+    padding: 15px;
+  }
+
+  .loan-faq-question-text {
+    font-size: 12px;
+  }
+
+  .loan-faq-question-number {
+    font-size: 9px;
+  }
+
+  .loan-faq-chevron {
+    width: 27px;
+    height: 27px;
+  }
+
+  .loan-faq-answer {
+    padding: 0 15px 17px 51px;
+  }
+
+  .loan-faq-answer p {
+    font-size: 11px;
+
+    line-height: 1.7;
+  }
+
+  .loan-faq-note {
+    flex-direction: column;
+
+    gap: 3px;
+
+    padding: 13px;
+  }
+
+}
